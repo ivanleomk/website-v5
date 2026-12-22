@@ -7,6 +7,7 @@ import agenticSearchContent, { frontmatter as agenticSearchFrontmatter } from ".
 import buildingReliableLlmApplicationsContent, { frontmatter as buildingReliableLlmApplicationsFrontmatter } from "./building-reliable-llm-applications.mdx";
 import grepBeatsSqliteFtsContent, { frontmatter as grepBeatsSqliteFtsFrontmatter } from "./grep-beats-sqlite-fts.mdx";
 import howDoesInstructorWorkContent, { frontmatter as howDoesInstructorWorkFrontmatter } from "./how-does-instructor-work.mdx";
+import letterToMySisterContent, { frontmatter as letterToMySisterFrontmatter } from "./letter-to-my-sister.mdx";
 import migratingToReactInkContent, { frontmatter as migratingToReactInkFrontmatter } from "./migrating-to-react-ink.mdx";
 import reportErrorBarsContent, { frontmatter as reportErrorBarsFrontmatter } from "./report-error-bars.mdx";
 import runningBetterExperimentsContent, { frontmatter as runningBetterExperimentsFrontmatter } from "./running-better-experiments.mdx";
@@ -246,6 +247,38 @@ export const blogPosts: BlogPost[] = [
         {
             "text": "Why you probably shouldn't roll your own",
             "id": "why-you-probably-shouldnt-roll-your-own",
+            "level": 2
+        }
+    ],
+  },
+  {
+    slug: "letter-to-my-sister",
+    frontmatter: letterToMySisterFrontmatter,
+    Content: letterToMySisterContent,
+    headings: [
+        {
+            "text": "Hope for the Best and Plan for the Worst",
+            "id": "hope-for-the-best-and-plan-for-the-worst",
+            "level": 2
+        },
+        {
+            "text": "Be Aggressive and Work Hard",
+            "id": "be-aggressive-and-work-hard",
+            "level": 2
+        },
+        {
+            "text": "Choose Risks Wisely",
+            "id": "choose-risks-wisely",
+            "level": 2
+        },
+        {
+            "text": "Invest in Things That Compound",
+            "id": "invest-in-things-that-compound",
+            "level": 2
+        },
+        {
+            "text": "Time in the Market Matters Most",
+            "id": "time-in-the-market-matters-most",
             "level": 2
         }
     ],

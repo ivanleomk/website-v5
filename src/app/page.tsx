@@ -13,6 +13,12 @@ export const metadata: Metadata = {
 export default function Home() {
   const selectedEssays = [
     {
+      slug: "letter-to-my-sister",
+      title: "Turning 30: A Letter to My Sister",
+      date: "Dec 2026",
+      description: "Lessons I've learned turning 30, written as a letter to my sister.",
+    },
+    {
       slug: "value-maxxing",
       title: "Value Maxxing",
       date: "Sep 2026",
