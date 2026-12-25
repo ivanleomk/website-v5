@@ -257,8 +257,8 @@ export const blogPosts: BlogPost[] = [
     Content: letterToMySisterContent,
     headings: [
         {
-            "text": "Hope for the Best and Plan for the Worst",
-            "id": "hope-for-the-best-and-plan-for-the-worst",
+            "text": "Choose Your Own Values and Leave Room for Chance",
+            "id": "choose-your-own-values-and-leave-room-for-chance",
             "level": 2
         },
         {
@@ -277,8 +277,18 @@ export const blogPosts: BlogPost[] = [
             "level": 2
         },
         {
-            "text": "Time in the Market Matters Most",
-            "id": "time-in-the-market-matters-most",
+            "text": "Treasure the Friends Who Stay Across Seasons",
+            "id": "treasure-the-friends-who-stay-across-seasons",
+            "level": 2
+        },
+        {
+            "text": "Take Care of Your Body",
+            "id": "take-care-of-your-body",
+            "level": 2
+        },
+        {
+            "text": "Time in the Market—and Remember You Are Not Your Work",
+            "id": "time-in-the-marketand-remember-you-are-not-your-work",
             "level": 2
         }
     ],
