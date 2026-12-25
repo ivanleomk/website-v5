@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { blogPosts, getBlogPost } from "@/content/blog/registry";
 import TableOfContents from "./toc";
 import NewsletterSignup from "@/components/newsletter-signup";
+import { Sidenote } from "@/components/sidenote";
 import type { Metadata } from "next";
 
 export function generateStaticParams() {
@@ -44,6 +45,7 @@ function slugify(text: string) {
 
 // Custom heading components that add id attributes for TOC linking
 const mdxComponents = {
+  Sidenote,
   h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => {
     const text =
       typeof props.children === "string"

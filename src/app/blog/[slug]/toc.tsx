@@ -37,9 +37,9 @@ export default function TableOfContents({ headings }: { headings: Heading[] }) {
       className="hidden xl:block fixed z-10"
       aria-label="Table of contents"
       style={{
-        right: "max(2rem, calc((100vw - 800px) / 2 - 200px))",
+        left: "max(2rem, calc((100vw - 800px) / 2 - 210px))",
         top: "6rem",
-        width: "170px",
+        width: "180px",
       }}
     >
       <div className="sticky top-24">
