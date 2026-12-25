@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import TableOfContents from "@/app/blog/[slug]/toc";
 import NewsletterSignup from "@/components/newsletter-signup";
 import type { BlogHeading } from "@/content/blog/registry";
@@ -27,6 +27,27 @@ export function BilingualPost({
   chinese,
 }: BilingualPostProps) {
   const [lang, setLang] = useState<"en" | "zh">("en");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("lang")?.toLowerCase() === "zh") {
+      setLang("zh");
+    }
+  }, []);
+
+  const toggleLang = () => {
+    const next = lang === "en" ? "zh" : "en";
+    setLang(next);
+
+    const url = new URL(window.location.href);
+    if (next === "zh") {
+      url.searchParams.set("lang", "zh");
+    } else {
+      url.searchParams.delete("lang");
+    }
+    window.history.replaceState({}, "", url.toString());
+  };
+
   const isZh = lang === "zh";
   const headings = isZh ? zhHeadings : enHeadings;
 
@@ -45,7 +66,7 @@ export function BilingualPost({
           </div>
           <button
             type="button"
-            onClick={() => setLang((prev) => (prev === "en" ? "zh" : "en"))}
+            onClick={toggleLang}
             className="text-[13px] px-3 py-1 rounded-full border border-[#e5e5e5] text-[#282828] hover:border-[#282828] transition-colors cursor-pointer"
           >
             {isZh ? "Read in English" : "Chinese Translation · 中文"}
